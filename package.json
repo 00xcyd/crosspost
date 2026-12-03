@@ -1,0 +1,19 @@
+{
+  "name": "crosspost",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Queue-based cross-poster for X, Reddit, LinkedIn, and Bluesky.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "crosspost": "./src/cli.js"
+  },
+  "scripts": {
+    "check": "node src/cli.js check",
+    "list": "node src/cli.js list",
+    "run": "node src/cli.js run",
+    "test": "node --test test/"
+  }
+}
