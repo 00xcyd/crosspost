@@ -1,5 +1,7 @@
 # crosspost
 
+[![test](https://github.com/00xcyd/crosspost/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/00xcyd/crosspost/actions/workflows/test.yml)
+
 A small, local, queue-based cross-poster for **X**, **Bluesky**, **LinkedIn**, and **Reddit**.
 
 You write a post once as a Markdown file, schedule it, and a launchd job publishes it to each network on time. There is no npm install, no database, and no cloud service holding your tokens.
